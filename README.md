@@ -1,4 +1,6 @@
-Hey there, welcome to FreePixelStudio 🏢👾
+Hey there, welcome to FreePixelStudio
+
+🏢👾
 I built FreePixelStudio as a solo dev — originally just for myself, because I wanted a way to vibe-code mini-games and handy tools on the go from my phone (by typing or just using my voice), without getting hit by expensive subscriptions or strict platform limits.
 
 
